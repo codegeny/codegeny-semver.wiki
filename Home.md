@@ -1,5 +1,7 @@
 The following table lists all checks that are performed, how the version is changed and where it is implemented.
 
+Remark: patch changes are not implemented.
+
 <table>
 	<tr>
 		<th colspan="3">API packages</th>
@@ -81,7 +83,7 @@ The following table lists all checks that are performed, how the version is chan
 		<td>major</td>
 	</tr>
 	<tr>
-		<td rowpsan="2">Move API method up type hierarchy</td>
+		<td rowspan="2">Move API method up type hierarchy</td>
 		<td>If method in supertype need not be implemented by Client</td>
 		<td>minor</td>
 	</tr>
