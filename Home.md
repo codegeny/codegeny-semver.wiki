@@ -40,7 +40,7 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Change public type in API package to make non-public</td>
 		<td>major</td>
-		<td><code>ClassCheckers.TYPE_CHANGE_UBLIC_TO_NON_PUBLIC</code></td>
+		<td><code>ClassCheckers.TYPE_CHANGE_PUBLIC_TO_NON_PUBLIC</code></td>
 	</tr>
 	<tr>
 		<td>Change kind of API type (class, interface, enum, or annotation type)</td>
@@ -53,26 +53,32 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Add abstract method if method need not be implemented by Client</td>
 		<td>minor</td>
+		<td><code>MethodCheckers.ADD_NON_DEFAULT_METHOD_NOT_IMPLEMENTABLE_BY_CLIENT</code></td>
 	</tr>
 	<tr>
 		<td>Add abstract method if method must be implemented by Client</td>
 		<td>major</td>
+		<td><code>MethodCheckers.ADD_NON_DEFAULT_METHOD_IMPLEMENTABLE_BY_CLIENT</code></td>
 	</tr>
 	<tr>
 		<td>Add default method if interface not implementable by Client</td>
 		<td>minor</td>
+		<td><code>MethodCheckers.ADD_DEFAULT_METHOD_NOT_IMPLEMENTABLE_BY_CLIENT</code></td>
 	</tr>
 	<tr>
 		<td>Add default method if interface implementable by Client</td>
 		<td>major</td>
+		<td><code>MethodCheckers.ADD_DEFAULT_METHOD_IMPLEMENTABLE_BY_CLIENT</code></td>
 	</tr>
 	<tr>
 		<td>Add static method</td>
 		<td>minor</td>
+		<td><code>MethodCheckers.ADD_STATIC_METHOD</code></td>
 	</tr>
 	<tr>
 		<td>Delete API method</td>
 		<td>major</td>
+		<td><code>MemberCheckers.DELETE_MEMBER</code></td>
 	</tr>
 	<tr>
 		<td>Move API method up type hierarchy if method in supertype need not be implemented by Client</td>
@@ -97,6 +103,7 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Delete API field</td>
 		<td>major</td>
+		<td><code>MemberCheckers.DELETE_MEMBER</code></td>
 	</tr>
 	<tr>
 		<td>Expand superinterface set (direct or inherited)</td>
@@ -131,18 +138,22 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Add type parameter if interface has no type parameters</td>
 		<td>minor</td>
+		<td><code>GenericDeclarationCheckers.ADD_TYPE_PARAMETER_WHEN_NO_PARAMETERS_EXIST</code></td>
 	</tr>
 	<tr>
 		<td>Add type parameter if interface has type parameters</td>
 		<td>major</td>
+		<td><code>GenericDeclarationCheckers.ADD_TYPE_PARAMETER_WHEN_OTHER_PARAMETERS_EXIST</code></td>
 	</tr>
 	<tr>
 		<td>Delete type parameter</td>
 		<td>major</td>
+		<td><code>GenericDeclarationCheckers.DELETE_TYPE</code></td>
 	</tr>
 	<tr>
 		<td>Re-order type parameters</td>
 		<td>major</td>
+		<td><code>GenericDeclarationCheckers.CHANGE_TYPE_PARAMETERS_BOUNDS</code></td>
 	</tr>
 	<tr>
 		<td>Rename type parameter</td>
@@ -152,18 +163,22 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Add, delete, or change type bounds of type parameter</td>
 		<td>major</td>
+		<td><code>GenericDeclarationCheckers.CHANGE_TYPE_PARAMETERS_BOUNDS</code></td>
 	</tr>
 	<tr>
 		<td>Add element to annotation type if element has a default value</td>
 		<td>minor</td>
+		<td><code>MethodCheckers.ADD_ANNOTATION_ELEMENT_WITH_DEFAULT_VALUE</code></td>
 	</tr>
 	<tr>
 		<td>Add element to annotation type if element has no default value</td>
 		<td>major</td>
+		<td><code>MethodCheckers.ADD_ANNOTATION_ELEMENT_WITHOUT_DEFAULT_VALUE</code></td>
 	</tr>
 	<tr>
 		<td>Delete element from annotation type</td>
 		<td>major</td>
+		<td><code>MemberCheckers.DELETE_MEMBER</code></td>
 	</tr>
 	<tr>
 		<th colspan="3">API interfaces - API methods</th>
@@ -189,6 +204,7 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Change result type (including void)</td>
 		<td>major</td>
+		<td><code>MethodCheckers.CHANGE_RESULT_TYPE</code></td>
 	</tr>
 	<tr>
 		<td>Add checked exceptions thrown</td>
@@ -234,12 +250,12 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Add type parameter if method has no type parameters</td>
 		<td>minor</td>
-		<td><code>GenericDeclarationCheckers.ADD_TYPE_PARAMETER</code></td>
+		<td><code>GenericDeclarationCheckers.ADD_TYPE_PARAMETER_WHEN_NO_PARAMETERS_EXIST</code></td>
 	</tr>
 	<tr>
 		<td>Add type parameter if method has type parameters</td>
 		<td>major</td>
-		<td><code>GenericDeclarationCheckers.ADD_TYPE_PARAMETER</code></td>
+		<td><code>GenericDeclarationCheckers.ADD_TYPE_PARAMETER_WHEN_OTHER_PARAMETERS_EXIST</code></td>
 	</tr>
 	<tr>
 		<td>Delete type parameter</td>
@@ -249,7 +265,7 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Re-order type parameters</td>
 		<td>major</td>
-		<td><code>GenericDeclarationCheckers.RENAME_TYPE_PARAMETER</code> (!)</td>
+		<td><code>GenericDeclarationCheckers.CHANGE_TYPE_PARAMETERS_BOUNDS</code></td>
 	</tr>
 	<tr>
 		<td>Rename type parameter</td>
@@ -259,7 +275,7 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Add, delete, or change type bounds of type parameter</td>
 		<td>major</td>
-		<td><code>GenericDeclarationCheckers.RENAME_TYPE_PARAMETER</code> (!)</td>
+		<td><code>GenericDeclarationCheckers.CHANGE_TYPE_PARAMETERS_BOUNDS</code></td>
 	</tr>
 	<tr>
 		<td>Change last parameter from array type T[] to variable arity T...</td>
@@ -274,6 +290,7 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Add default clause to annotation type element</td>
 		<td>minor</td>
+		<td><code>MethodCheckers.ADD_DEFAULT_CLAUSE</code></td>
 	</tr>
 	<tr>
 		<td>Change default clause on annotation type element</td>
@@ -283,6 +300,7 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Delete default clause from annotation type element</td>
 		<td>major</td>
+		<td><code>MethodCheckers.REMOVE_DEFAULT_CLAUSE</code></td>
 	</tr>
 	<tr>
 		<th colspan="3">API interfaces - API fields</th>
@@ -306,14 +324,17 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Add API method if method need not be reimplemented by Client</td>
 		<td>minor</td>
+		<td><code>MethodCheckers.ADD_NON_DEFAULT_METHOD_NOT_IMPLEMENTABLE_BY_CLIENT</code></td>
 	</tr>
 	<tr>
 		<td>Add API method if method must be reimplemented by Client</td>
 		<td>major</td>
+		<td><code>MethodCheckers.ADD_NON_DEFAULT_METHOD_IMPLEMENTABLE_BY_CLIENT</code></td>
 	</tr>
 	<tr>
 		<td>Delete API method</td>
 		<td>major</td>
+		<td><code>MemberCheckers.DELETE_MEMBER</code></td>
 	</tr>
 	<tr>
 		<td>Move API method up type hierarchy if method in supertype need not be reimplemented by Client</td>
@@ -330,14 +351,17 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Add API constructor if there are other constructors</td>
 		<td>minor</td>
+		<td><code>ConstructorCheckers.ADD_CONSTRUCTOR_IF_OTHER_CONSTRUCTORS_EXISTS</code></td>
 	</tr>
 	<tr>
 		<td>Add API constructor if this is only constructor</td>
 		<td>major</td>
+		<td><code>ConstructorCheckers.ADD_CONSTRUCTOR_IF_NO_CONSTRUCTORS_EXISTS</code></td>
 	</tr>
 	<tr>
 		<td>Delete API constructor</td>
 		<td>major</td>
+		<td><code>MemberCheckers.DELETE_MEMBER</code></td>
 	</tr>
 	<tr>
 		<td>Add API field if class is not subclassable by Client</td>
@@ -350,6 +374,7 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Delete API field</td>
 		<td>major</td>
+		<td><code>MemberCheckers.DELETE_MEMBER</code></td>
 	</tr>
 	<tr>
 		<td>Expand superinterface set (direct or inherited)</td>
@@ -417,18 +442,22 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Add type parameter if class has no type parameters</td>
 		<td>minor</td>
+		<td><code>GenericDeclarationCheckers.ADD_TYPE_PARAMETER_WHEN_NO_PARAMETERS_EXIST</code></td>
 	</tr>
 	<tr>
 		<td>Add type parameter if class has type parameters</td>
 		<td>major</td>
+		<td><code>GenericDeclarationCheckers.ADD_TYPE_PARAMETER_WHEN_OTHER_PARAMETERS_EXIST</code></td>
 	</tr>
 	<tr>
 		<td>Delete type parameter</td>
 		<td>major</td>
+		<td><code>GenericDeclarationCheckers.DELETE_TYPE_PARAMETER</code></td>
 	</tr>
 	<tr>
 		<td>Re-order type parameters</td>
 		<td>major</td>
+		<td><code>GenericDeclarationCheckers.CHANGE_TYPE_PARAMETERS_BOUNDS</code></td>
 	</tr>
 	<tr>
 		<td>Rename type parameter</td>
@@ -438,10 +467,12 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Add, delete, or change type bounds of type parameter</td>
 		<td>major</td>
+		<td><code>GenericDeclarationCheckers.CHANGE_TYPE_PARAMETERS_BOUNDS</code></td>
 	</tr>
 	<tr>
 		<td>Rename enum constant</td>
 		<td>major</td>
+		<td><em>considered as add+delete enum constant</em></td>
 	</tr>
 	<tr>
 		<td>Add, change, or delete enum constant arguments</td>
@@ -484,6 +515,7 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Change method name</td>
 		<td>major</td>
+		<td><em>considered as add+delete method</em></td>
 	</tr>
 	<tr>
 		<td>Add or delete formal parameter</td>
@@ -496,10 +528,12 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Change result type (including void)</td>
 		<td>major</td>
+		<td><code>MethodCheckers.CHANGE_RESULT_TYPE</code></td>
 	</tr>
 	<tr>
 		<td>Add checked exceptions thrown</td>
 		<td>major</td>
+		<td><code>ExecutableCheckers.ADD_CHECKED_EXCEPTION</code></td>
 	</tr>
 	<tr>
 		<td>Add unchecked exceptions thrown</td>
@@ -509,6 +543,7 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Delete checked exceptions thrown</td>
 		<td>major</td>
+		<td><code>ExecutableCheckers.REMOVE_CHECKED_EXCEPTION</code></td>
 	</tr>
 	<tr>
 		<td>Delete unchecked exceptions thrown</td>
@@ -523,10 +558,12 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Decrease access; that is, from protected access to default or private access; or from public access to protected, default, or private access</td>
 		<td>major</td>
+		<td><code>MemberCheckers.DECREASE_ACCESS</code></td>
 	</tr>
 	<tr>
 		<td>Increase access; that is, from protected access to public access</td>
 		<td>minor</td>
+		<td><code>MemberCheckers.INCREASE_ACCESS</code></td>
 	</tr>
 	<tr>
 		<td>Change abstract to non-abstract</td>
@@ -551,10 +588,12 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Change static to non-static</td>
 		<td>major</td>
+		<td><code>MemberCheckers.CHANGE_STATIC_TO_NON_STATIC</code></td>
 	</tr>
 	<tr>
 		<td>Change non-static to static</td>
 		<td>major</td>
+		<td><code>MemberCheckers.CHANGE_NON_STATIC_TO_STATIC</code></td>
 	</tr>
 	<tr>
 		<td>Change native to non-native</td>
@@ -579,18 +618,22 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Add type parameter if method has no type parameters</td>
 		<td>minor</td>
+		<td><code>GenericDeclarationCheckers.ADD_TYPE_PARAMETER_WHEN_NO_PARAMETERS_EXIST</code></td>
 	</tr>
 	<tr>
 		<td>Add type parameter if method has type parameters</td>
 		<td>major</td>
+		<td><code>GenericDeclarationCheckers.ADD_TYPE_PARAMETER_WHEN_OTHER_PARAMETERS_EXIST</code></td>
 	</tr>
 	<tr>
 		<td>Delete type parameter</td>
 		<td>major</td>
+		<td><code>GenericDeclarationCheckers.DELETE_TYPE_PARAMETER</code></td>
 	</tr>
 	<tr>
 		<td>Re-order type parameters</td>
 		<td>major</td>
+		<td><code>GenericDeclarationCheckers.CHANGE_TYPE_PARAMETER_BOUNDS</code></td>
 	</tr>
 	<tr>
 		<td>Rename type parameter</td>
@@ -600,14 +643,17 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Add, delete, or change type bounds of type parameter</td>
 		<td>major</td>
+		<td><code>GenericDeclarationCheckers.CHANGE_TYPE_PARAMETER_BOUNDS</code></td>
 	</tr>
 	<tr>
 		<td>Change last parameter from array type T[] to variable arity T...</td>
 		<td>minor</td>
+		<td><code>ExecutableCheckers.CHANGE_LAST_PARAMETER_FROM_ARRAY_TO_VARARGS</code></td>
 	</tr>
 	<tr>
 		<td>Change last parameter from variable arity T... to array type T[]</td>
 		<td>major</td>
+		<td><code>ExecutableCheckers.CHANGE_LAST_PARAMETER_FROM_VARARGS_TO_ARRAY</code></td>
 	</tr>
 	<tr>
 		<th colspan="3">API classes - API fields</th>
@@ -615,6 +661,7 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Change type of API field</td>
 		<td>major</td>
+		<td><code>FieldCheckers.CHANGE_TYPE</code></td>
 	</tr>
 	<tr>
 		<td>Change value of API field if field is compile-time constant</td>
@@ -627,10 +674,12 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Decrease access; that is, from protected access to default or private access; or from public access to protected, default, or private access</td>
 		<td>major</td>
+		<td><code>MemberCheckers.DECREASE_ACCESS</code></td>
 	</tr>
 	<tr>
 		<td>Increase access; that is, from protected access to public access</td>
 		<td>minor</td>
+		<td><code>MemberCheckers.INCREASE_ACCESS</code></td>
 	</tr>
 	<tr>
 		<td>Change final to non-final if field is non-static</td>
@@ -651,10 +700,12 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Change static to non-static</td>
 		<td>major</td>
+		<td><code>MemberCheckers.CHANGE_STATIC_TO_NON_STATIC</code></td>
 	</tr>
 	<tr>
 		<td>Change non-static to static</td>
 		<td>major</td>
+		<td><code>MemberCheckers.CHANGE_NON_STATIC_TO_STATIC</code></td>
 	</tr>
 	<tr>
 		<td>Change transient to non-transient</td>
