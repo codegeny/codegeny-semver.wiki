@@ -30,26 +30,31 @@ Remark: patch changes are not implemented.
 		<td>Add non-public (non-API) type to API package</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Delete non-public (non-API) type from API package</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Change non-public (non-API) type in API package to make public (API)</td>
 		<td>&mdash;</td>
-		<td>patch</td>
+		<td>minor</td>
+		<td><code>ClassCheckers.TYPE_CHANGE_NON_PUBLIC_TO_PUBLIC</code></td>
 	</tr>
 	<tr>
 		<td>Change public type in API package to make non-public</td>
 		<td>&mdash;</td>
 		<td>major</td>
+		<td><code>ClassCheckers.TYPE_CHANGE_UBLIC_TO_NON_PUBLIC</code></td>
 	</tr>
 	<tr>
 		<td>Change kind of API type (class, interface, enum, or annotation type)</td>
 		<td>&mdash;</td>
 		<td>major</td>
+		<td><code>ClassCheckers.TYPE_CHANGE_KIND</code></td>
 	</tr>
 	<tr>
 		<th colspan="3">API interfaces</th>
@@ -124,6 +129,7 @@ Remark: patch changes are not implemented.
 		<td>Add, delete, or change static initializers</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td rowspan="2">Add API type member</td>
@@ -143,6 +149,7 @@ Remark: patch changes are not implemented.
 		<td>Re-order field, method, and type member declarations</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td rowspan="2">Add type parameter</td>
@@ -167,6 +174,7 @@ Remark: patch changes are not implemented.
 		<td>Rename type parameter</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Add, delete, or change type bounds of type parameter</td>
@@ -194,11 +202,13 @@ Remark: patch changes are not implemented.
 		<td>Change formal parameter name</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Change method name</td>
 		<td>&mdash;</td>
 		<td>major</td>
+		<td><em>considered as add+delete method</em></td>
 	</tr>
 	<tr>
 		<td>Add or delete formal parameter</td>
@@ -219,26 +229,31 @@ Remark: patch changes are not implemented.
 		<td>Add checked exceptions thrown</td>
 		<td>&mdash;</td>
 		<td>major</td>
+		<td><code>ExecutableCheckers.ADD_CHECKED_EXCEPTION</code></td>
 	</tr>
 	<tr>
 		<td>Add unchecked exceptions thrown</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Delete checked exceptions thrown</td>
 		<td>&mdash;</td>
 		<td>major</td>
+		<td><code>ExecutableCheckers.REMOVE_CHECKED_EXCEPTION</code></td>
 	</tr>
 	<tr>
 		<td>Delete unchecked exceptions thrown</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Re-order list of exceptions thrown</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Change static to non-static</td>
@@ -264,40 +279,48 @@ Remark: patch changes are not implemented.
 		<td rowspan="2">Add type parameter</td>
 		<td>If method has no type parameters</td>
 		<td>minor</td>
+		<td><code>GenericDeclarationCheckers.ADD_TYPE_PARAMETER</code></td>
 	</tr>
 	<tr>
 		<td>If method has type parameters</td>
 		<td>major</td>
+		<td><code>GenericDeclarationCheckers.ADD_TYPE_PARAMETER</code></td>
 	</tr>
 	<tr>
 		<td>Delete type parameter</td>
 		<td>&mdash;</td>
 		<td>major</td>
+		<td><code>GenericDeclarationCheckers.DELETE_TYPE_PARAMETER</code></td>
 	</tr>
 	<tr>
 		<td>Re-order type parameters</td>
 		<td>&mdash;</td>
 		<td>major</td>
+		<td><code>GenericDeclarationCheckers.RENAME_TYPE_PARAMETER</code> (!)</td>
 	</tr>
 	<tr>
 		<td>Rename type parameter</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Add, delete, or change type bounds of type parameter</td>
 		<td>&mdash;</td>
 		<td>major</td>
+		<td><code>GenericDeclarationCheckers.RENAME_TYPE_PARAMETER</code> (!)</td>
 	</tr>
 	<tr>
 		<td>Change last parameter from array type T[] to variable arity T...</td>
 		<td>&mdash;</td>
 		<td>minor</td>
+		<td><code>ExecutableCheckers.CHANGE_LAST_PARAMETER_FROM_ARRAY_TO_VARARGS</code></td>
 	</tr>
 	<tr>
 		<td>Change last parameter from variable arity T... to array type T[]</td>
 		<td>&mdash;</td>
 		<td>major</td>
+		<td><code>ExecutableCheckers.CHANGE_LAST_PARAMETER_FROM_VARARGS_TO_ARRAY</code></td>
 	</tr>
 	<tr>
 		<td>Add default clause to annotation type element</td>
@@ -308,6 +331,7 @@ Remark: patch changes are not implemented.
 		<td>Change default clause on annotation type element</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Delete default clause from annotation type element</td>
@@ -321,6 +345,7 @@ Remark: patch changes are not implemented.
 		<td>Change type of API field</td>
 		<td>&mdash;</td>
 		<td>major</td>
+		<td><code>FieldCheckers.CHANGE_TYPE</code></td>
 	</tr>
 	<tr>
 		<td rowspan="2">Change value of API field</td>
@@ -414,6 +439,7 @@ Remark: patch changes are not implemented.
 		<td>Add, delete, or change static or instance initializers</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td rowspan="2">Add API type member</td>
@@ -433,31 +459,37 @@ Remark: patch changes are not implemented.
 		<td>Re-order field, method, constructor, and type member declarations</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Add or delete non-API members; that is, private or default access fields, methods, constructors, and type members</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Change abstract to non-abstract</td>
 		<td>&mdash;</td>
 		<td>minor</td>
+		<td><code>ClassCheckers.TYPE_CHANGE_ABSTRACT_TO_NON_ABSTRACT</code></td>
 	</tr>
 	<tr>
 		<td>Change non-abstract to abstract</td>
 		<td>&mdash;</td>
 		<td>major</td>
+		<td><code>ClassCheckers.TYPE_CHANGE_NON_ABSTRACT_TO_ABSTRACT</code></td>
 	</tr>
 	<tr>
 		<td>Change final to non-final</td>
 		<td>&mdash;</td>
 		<td>minor</td>
+		<td><code>ClassCheckers.TYPE_CHANGE_FINAL_TO_NON_FINAL</code></td>
 	</tr>
 	<tr>
 		<td>Change non-final to final</td>
 		<td>&mdash;</td>
 		<td>major</td>
+		<td><code>ClassCheckers.TYPE_CHANGE_NON_FINAL_TO_FINAL</code></td>
 	</tr>
 	<tr>
 		<td rowspan="2">Add type parameter</td>
@@ -482,6 +514,7 @@ Remark: patch changes are not implemented.
 		<td>Rename type parameter</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Add, delete, or change type bounds of type parameter</td>
@@ -497,26 +530,31 @@ Remark: patch changes are not implemented.
 		<td>Add, change, or delete enum constant arguments</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Add, change, or delete enum constant class body</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Add enum constant</td>
 		<td>&mdash;</td>
 		<td>minor</td>
+		<td><code>ClassCheckers.ENUM_ADD_CONSTANT</code></td>
 	</tr>
 	<tr>
 		<td>Delete enum constant</td>
 		<td>&mdash;</td>
 		<td>major</td>
+		<td><code>ClassCheckers.ENUM_DELETE_CONSTANT</code></td>
 	</tr>
 	<tr>
 		<td>Re-order enum constants</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><code>ClassCheckers.ENUM_REORDER_CONSTANT</code></td>
 	</tr>
 	<tr>
 		<th colspan="3">API classes - API methods and constructors</th>
@@ -525,11 +563,13 @@ Remark: patch changes are not implemented.
 		<td>Change body of method or constructor</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Change formal parameter name</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Change method name</td>
@@ -560,6 +600,7 @@ Remark: patch changes are not implemented.
 		<td>Add unchecked exceptions thrown</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Delete checked exceptions thrown</td>
@@ -570,14 +611,16 @@ Remark: patch changes are not implemented.
 		<td>Delete unchecked exceptions thrown</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Re-order list of exceptions thrown</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
-		<td>Decrease access; that is, from protected access to default or private access; or from public access toprotected, default, or private access</td>
+		<td>Decrease access; that is, from protected access to default or private access; or from public access to protected, default, or private access</td>
 		<td>&mdash;</td>
 		<td>major</td>
 	</tr>
@@ -624,21 +667,25 @@ Remark: patch changes are not implemented.
 		<td>Change native to non-native</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Change non-native to native</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Change synchronized to non-synchronized</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Change non-synchronized to synchronized</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td rowspan="2">Add type parameter</td>
@@ -663,6 +710,7 @@ Remark: patch changes are not implemented.
 		<td>Rename type parameter</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Add, delete, or change type bounds of type parameter</td>
@@ -738,11 +786,13 @@ Remark: patch changes are not implemented.
 		<td>Change transient to non-transient</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Change non-transient to transient</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<th colspan="3">API classes - API type members</th>
@@ -764,25 +814,30 @@ Remark: patch changes are not implemented.
 		<td>Add non-API package</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Delete non-API package</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Add class or interface to non-API package</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Delete class or interface in a non-API package</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Change existing class or interface in non-API package</td>
 		<td>&mdash;</td>
 		<td>patch</td>
+		<td><em>not implemented</em></td>
 	</tr>
 </table>
