@@ -4,7 +4,7 @@ Remark: patch changes are not implemented.
 
 <table>
 	<tr>
-		<th colspan="3">API packages</th>
+		<th colspan="4">API packages</th>
 	</tr>
 	<tr>
 		<td>Add API package</td>
@@ -57,7 +57,7 @@ Remark: patch changes are not implemented.
 		<td><code>ClassCheckers.TYPE_CHANGE_KIND</code></td>
 	</tr>
 	<tr>
-		<th colspan="3">API interfaces</th>
+		<th colspan="4">API interfaces</th>
 	</tr>
 	<tr>
 		<td rowspan="2">Add abstract method</td>
@@ -196,7 +196,7 @@ Remark: patch changes are not implemented.
 		<td>major</td>
 	</tr>
 	<tr>
-		<th colspan="3">API interfaces - API methods</th>
+		<th colspan="4">API interfaces - API methods</th>
 	</tr>
 	<tr>
 		<td>Change formal parameter name</td>
@@ -339,7 +339,7 @@ Remark: patch changes are not implemented.
 		<td>major</td>
 	</tr>
 	<tr>
-		<th colspan="3">API interfaces - API fields</th>
+		<th colspan="4">API interfaces - API fields</th>
 	</tr>
 	<tr>
 		<td>Change type of API field</td>
@@ -357,7 +357,7 @@ Remark: patch changes are not implemented.
 		<td>minor</td>
 	</tr>
 	<tr>
-		<th colspan="3">API classes</th>
+		<th colspan="4">API classes</th>
 	</tr>
 	<tr>
 		<td rowspan="2">Add API method</td>
@@ -557,7 +557,7 @@ Remark: patch changes are not implemented.
 		<td><code>ClassCheckers.ENUM_REORDER_CONSTANT</code></td>
 	</tr>
 	<tr>
-		<th colspan="3">API classes - API methods and constructors</th>
+		<th colspan="4">API classes - API methods and constructors</th>
 	</tr>
 	<tr>
 		<td>Change body of method or constructor</td>
@@ -728,7 +728,7 @@ Remark: patch changes are not implemented.
 		<td>major</td>
 	</tr>
 	<tr>
-		<th colspan="3">API classes - API fields</th>
+		<th colspan="4">API classes - API fields</th>
 	</tr>
 	<tr>
 		<td>Change type of API field</td>
@@ -795,7 +795,7 @@ Remark: patch changes are not implemented.
 		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
-		<th colspan="3">API classes - API type members</th>
+		<th colspan="4">API classes - API type members</th>
 	</tr>
 	<tr>
 		<td>Decrease access; that is, from protected access to default or private access; or from public access to protected, default, or private access</td>
@@ -808,7 +808,7 @@ Remark: patch changes are not implemented.
 		<td>minor</td>
 	</tr>
 	<tr>
-		<th colspan="3">non-API packages</th>
+		<th colspan="4">non-API packages</th>
 	</tr>
 	<tr>
 		<td>Add non-API package</td>
