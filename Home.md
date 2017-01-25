@@ -9,18 +9,22 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Add API package</td>
 		<td>minor</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Delete API package</td>
 		<td>major</td>
+		<td><em>not implemented</em></td>
 	</tr>
 	<tr>
 		<td>Add API type to API package</td>
 		<td>minor</td>
+		<td><code>ClassCheckers.ADD_TYPE</code></td>
 	</tr>
 	<tr>
 		<td>Delete API type from API package</td>
 		<td>major</td>
+		<td><code>ClassCheckers.DELETE_TYPE</code></td>
 	</tr>
 	<tr>
 		<td>Add non-public (non-API) type to API package</td>
@@ -35,12 +39,12 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Change non-public (non-API) type in API package to make public (API)</td>
 		<td>minor</td>
-		<td><code>ClassCheckers.TYPE_CHANGE_NON_PUBLIC_TO_PUBLIC</code></td>
+		<td><code>ClassCheckers.INCREASE_ACCESS</code></td>
 	</tr>
 	<tr>
 		<td>Change public type in API package to make non-public</td>
 		<td>major</td>
-		<td><code>ClassCheckers.TYPE_CHANGE_PUBLIC_TO_NON_PUBLIC</code></td>
+		<td><code>ClassCheckers.DECREASE_ACCESS</code></td>
 	</tr>
 	<tr>
 		<td>Change kind of API type (class, interface, enum, or annotation type)</td>
@@ -108,10 +112,12 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Expand superinterface set (direct or inherited)</td>
 		<td>minor</td>
+		<td><code>ClassCheckers.EXPAND_SUPERTYPES_SET</code></td>
 	</tr>
 	<tr>
 		<td>Contract superinterface set (direct or inherited)</td>
 		<td>major</td>
+		<td><code>ClassCheckers.CONTRACT_SUPERTYPES_SET</code></td>
 	</tr>
 	<tr>
 		<td>Add, delete, or change static initializers</td>
@@ -129,6 +135,7 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Delete API type member</td>
 		<td>major</td>
+		<td><code>ClassCheckers.DELETE_TYPE</code></td>
 	</tr>
 	<tr>
 		<td>Re-order field, method, and type member declarations</td>
@@ -191,15 +198,17 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Change method name</td>
 		<td>major</td>
-		<td><em>considered as add+delete method</em></td>
+		<td><em>considered as add+delete (methods are matched on [name, paramTypes])</em></td>
 	</tr>
 	<tr>
 		<td>Add or delete formal parameter</td>
 		<td>major</td>
+		<td><em>considered as add+delete (methods are matched on [name, paramTypes])</em></td>
 	</tr>
 	<tr>
 		<td>Change type of a formal parameter</td>
 		<td>major</td>
+		<td><code>MethodCheckers.CHANGE_GENERIC_PARAMETER_TYPE</code></td>
 	</tr>
 	<tr>
 		<td>Change result type (including void)</td>
@@ -234,18 +243,22 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Change static to non-static</td>
 		<td>major</td>
+		<td><code>MemberCheckers.CHANGE_STATIC_TO_NON_STATIC</code></td>
 	</tr>
 	<tr>
 		<td>Change non-static to static</td>
 		<td>major</td>
+		<td><code>MemberCheckers.CHANGE_NON_STATIC_TO_STATIC</code></td>
 	</tr>
 	<tr>
 		<td>Change default to abstract</td>
 		<td>major</td>
+		<td><code>MemberCheckers.CHANGE_DEFAULT_TO_ABSTRACT</code></td>
 	</tr>
 	<tr>
 		<td>Change abstract to default</td>
 		<td>minor</td>
+		<td><code>MemberCheckers.CHANGE_ABSTRACT_TO_DEFAULT</code></td>
 	</tr>
 	<tr>
 		<td>Add type parameter if method has no type parameters</td>
@@ -339,14 +352,17 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Move API method up type hierarchy if method in supertype need not be reimplemented by Client</td>
 		<td>minor</td>
+		<td><code>MethodCheckers.MOVE_UP_IN_HIERARCHY_IF_METHOD_NOT_IMPLEMENTABLE_BY_CLIENT</code></td>
 	</tr>
 	<tr>
 		<td>Move API method up type hierarchy if method in supertype must be reimplemented by Client</td>
 		<td>major</td>
+		<td><code>MethodCheckers.MOVE_UP_IN_HIERARCHY_IF_METHOD_IMPLEMENTABLE_BY_CLIENT</code></td>
 	</tr>
 	<tr>
 		<td>Move API method down type hierarchy</td>
 		<td>major</td>
+		<td><code>MethodCheckers.MOVE_DOWN_IN_HIERARCHY</code></td>
 	</tr>
 	<tr>
 		<td>Add API constructor if there are other constructors</td>
@@ -379,18 +395,22 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Expand superinterface set (direct or inherited)</td>
 		<td>minor</td>
+		<td><code>ClassCheckers.EXPAND_SUPERTYPES_SET</code></td>
 	</tr>
 	<tr>
 		<td>Contract superinterface set (direct or inherited)</td>
 		<td>major</td>
+		<td><code>ClassCheckers.CONTRACT_SUPERTYPES_SET</code></td>
 	</tr>
 	<tr>
 		<td>Expand superclass set (direct or inherited)</td>
 		<td>minor</td>
+		<td><code>ClassCheckers.EXPAND_SUPERTYPES_SET</code></td>
 	</tr>
 	<tr>
 		<td>Contract superclass set (direct or inherited)</td>
 		<td>major</td>
+		<td><code>ClassCheckers.CONTRACT_SUPERTYPES_SET</code></td>
 	</tr>
 	<tr>
 		<td>Add, delete, or change static or instance initializers</td>
@@ -408,6 +428,7 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Delete API type member</td>
 		<td>major</td>
+		<td><code>ClassCheckers.DELETE_TYPE</code></td>
 	</tr>
 	<tr>
 		<td>Re-order field, method, constructor, and type member declarations</td>
@@ -515,15 +536,17 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Change method name</td>
 		<td>major</td>
-		<td><em>considered as add+delete method</em></td>
+		<td><em>considered as add+delete (methods are matched on [name, paramTypes])</em></td>
 	</tr>
 	<tr>
 		<td>Add or delete formal parameter</td>
 		<td>major</td>
+		<td><em>considered as add+delete (methods are matched on [name, paramTypes])</em></td>
 	</tr>
 	<tr>
 		<td>Change type of a formal parameter</td>
 		<td>major</td>
+		<td><em>considered as add+delete (methods are matched on [name, paramTypes])</em></td>
 	</tr>
 	<tr>
 		<td>Change result type (including void)</td>
@@ -568,10 +591,12 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Change abstract to non-abstract</td>
 		<td>minor</td>
+		<td><code>MethodCheckers.CHANGE_ABSTRACT_TO_NON_ABSTRACT</code></td>
 	</tr>
 	<tr>
 		<td>Change non-abstract to abstract</td>
 		<td>major</td>
+		<td><code>MethodCheckers.CHANGE_NON_ABSTRACT_TO_ABSTRACT</code></td>
 	</tr>
 	<tr>
 		<td>Change final to non-final</td>
@@ -723,10 +748,12 @@ Remark: patch changes are not implemented.
 	<tr>
 		<td>Decrease access; that is, from protected access to default or private access; or from public access to protected, default, or private access</td>
 		<td>major</td>
+		<td><code>ClassCheckers.DECREASE_ACCESS</code></td>
 	</tr>
 	<tr>
 		<td>Increase access; that is, from protected access to public access</td>
 		<td>minor</td>
+		<td><code>ClassCheckers.INCREASE_ACCESS</code></td>
 	</tr>
 	<tr>
 		<th colspan="3">non-API packages</th>
